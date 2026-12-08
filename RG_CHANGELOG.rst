@@ -9,6 +9,9 @@ and this project adheres to customized Semantic Versioning e.g.: `verawood-rg.1`
 [Unreleased]
 ************
 
+[release/verawood-rg.1] - 2026-12-08
+************************************
+
 Changed:
 ========
 * Align the AuthZ pages with RG chrome spacing and stretch the page background to the viewport (VERA-29)
@@ -18,6 +21,8 @@ Fixed:
 ======
 * Data table block no longer grows by ~380px when a filter dropdown is opened, and wide tables
   scroll inside the table container instead of the page (VERA-29)
+* Size the Team Members search field from its placeholder, so the placeholder is no longer cut off (VERA-86)
+* Keep the admin console inside the screen on phone-sized screens (VERA-88)
 
 Removed:
 ========
